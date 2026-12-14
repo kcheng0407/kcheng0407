@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 176" width="960" height="176" role="img" aria-labelledby="title">
+  <title id="title">Hi! I'm Kai</title>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="176" rx="15"/></clipPath>
+    <linearGradient id="sky" x1="0" x2="1" y1=".6" y2=".3">
+      <stop stop-color="#eff7f6"/><stop offset=".48" stop-color="#f4f8f5"/><stop offset=".72" stop-color="#ffefdc"/><stop offset="1" stop-color="#d2ebed"/>
+    </linearGradient>
+    <linearGradient id="river">
+      <stop stop-color="#d6efeb"/><stop offset=".67" stop-color="#a1d8d4"/><stop offset=".74" stop-color="#f3dac1"/><stop offset=".82" stop-color="#9dd2cf"/><stop offset="1" stop-color="#77bcbe"/>
+    </linearGradient>
+    <linearGradient id="slope">
+      <stop stop-color="#c4e4dd"/><stop offset="1" stop-color="#509ca2"/>
+    </linearGradient>
+    <g id="storey">
+      <path d="M-12 0h24l-2 10H-10Z" fill="#205568"/>
+      <path d="M-11 1H3v9H-9Z" fill="#52989a"/>
+      <path d="M-9 2H2M-8.5 4.6H2M-8 7.2H2" fill="none" stroke="#adddd2" stroke-width=".85"/>
+      <path d="M5 2h5M5 4.6h4.5M5 7.2h4" fill="none" stroke="#548992" stroke-width=".8"/>
+      <path d="M-12.5 0H12.5" stroke="#184456" stroke-width="1.25"/>
+      <circle cy="9.6" r="1.2" fill="#efcc84"/>
+    </g>
+    <g id="windows" fill="#cce7df" opacity=".72">
+      <rect width="2" height="2"/><rect x="5" width="2" height="2"/>
+      <rect y="5" width="2" height="2"/><rect x="5" y="5" width="2" height="2"/>
+      <rect y="10" width="2" height="2"/><rect x="5" y="10" width="2" height="2"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="176" fill="url(#sky)"/>
+    <circle cx="690" cy="76" r="43" fill="#ffd6ad" opacity=".52"/>
+    <circle cx="690" cy="76" r="35" fill="#f9a476"/>
+    <g fill="none" stroke="#fffdfa" stroke-linecap="round">
+      <path d="M541 53h91m-38-6h53M662 74h95m-51-7h25M847 33h55m13 0h22M469 109h56" stroke-width="2" opacity=".84"/>
+      <path d="M533 59h23m306-21h34m-287 44h99M492 104h53" stroke-width="1.2"/>
+    </g>
+    <path fill="#c5ddda" d="M351 154L487 118l35-6 26-12 8 1 27-13 23 6 21-6 16-1 20 9 13 1 22-7 25-13 17 4 25-11 48 8 31-18 16-4 27 6 20-13 5 2 35-14 47 11v103Z"/>
+    <path fill="#98c9c8" d="M426 151l43-20 48-9 19-5 43-10 16-10 27 4 21-5 40 11 16-4 38-14 18 1 28-14 46 12 39-14 27 3 37-15 17-1 19-7v96Z"/>
+    <path fill="url(#slope)" d="M0 162Q94 139 143 146t93 7q79-4 137-18l57-12 36-1 55-17 48 12 52-8 43 10 51-13 39 3 68-19 22 2 47 5 58-17 22 6 26-11v90H0Z"/>
+    <g fill="#537f88" opacity=".85">
+      <path d="M557 146v-14h11v-11h5v-6h11v11h7v-8h10v10h14v-18h5v-4h6v19h9v-8h20v5h18v-14h9v9h17V97h4v-3h8v22h14v-7h21v-10h7v-7h5v19h19v32Z"/>
+      <path d="M787 142v-37h12V88h15v18h16V93h15v-6h8v14h11v-6h8V74h11v12h9v3h14v11h15V87h7v-7h12v22h7V67h13v77Z"/>
+    </g>
+    <g transform="translate(793 0)">
+      <path d="M0 9V39" stroke="#1c465b" stroke-width="1.6"/>
+      <path d="M-2 22h4v6h2v7h3v8H-7v-8h3v-7h2Z" fill="#2b6270"/>
+      <path d="M-3 31h6m-8 6H5" stroke="#70b6ad" stroke-width="1.5"/>
+      <use xlink:href="#storey" y="42"/><use xlink:href="#storey" y="52"/><use xlink:href="#storey" y="62"/><use xlink:href="#storey" y="72"/>
+      <use xlink:href="#storey" y="82"/><use xlink:href="#storey" y="92"/><use xlink:href="#storey" y="102"/><use xlink:href="#storey" y="112"/>
+      <path d="M-11 122h22l4 22h-30Z" fill="#254d60"/>
+      <path d="M-10 123H3v18h-16Z" fill="#549090"/>
+      <circle cx="-3" cy="120" r="3.6" fill="#edc887" stroke="#244f5b" stroke-width="1.3"/>
+    </g>
+    <g fill="#25566a">
+      <path d="M591 145v-9h36v-11h12v11h15v-9h10v-9h15v15h13v-10h11v-8h14v20h12v-12h6V97h15v32h7v-16h9v-10h9v37h42v-21h7V88l12-10v40h10v-7h16v17h10V99h17v20h19v-10h10v7h13V96h13v9h12v41Z"/>
+      <path d="M826 91l7-6v29h-7Zm-89 9h4v25h-4Zm137 2h8v23h-8Z" fill="#508b96"/>
+      <use xlink:href="#windows" x="666" y="121"/><use xlink:href="#windows" x="705" y="119"/>
+      <use xlink:href="#windows" x="746" y="116"/><use xlink:href="#windows" x="766" y="108"/>
+      <use xlink:href="#windows" x="850" y="115"/><use xlink:href="#windows" x="890" y="123"/>
+    </g>
+    <path fill="#1b6d70" d="M0 147q87-9 151 6t181-7q65-14 145-12t139 7q98-13 157-3t92-7q62-14 95-9v54H0Z"/>
+    <path fill="url(#river)" d="M0 153c106-15 178 24 285 6s141-17 232-12 93-4 178-4h265v33H0Z"/>
+    <g stroke="#397c88" fill="none" stroke-linecap="round">
+      <path d="M470 148h140m40 3h15m159-2h66m-144 6h81m38 8h67m-135 5h28M316 174h45m69-10h56m113 0h36" opacity=".8"/>
+      <path d="M665 146h43m-37 4h55m-67 5h44m-29 4h49m-42 4h20m-43 4h35" stroke="#ffefcc" stroke-width="2"/>
+      <path d="M439 145l3-22 3 22m107 0 3-22 3 22" stroke-width="2" stroke="#2a6071"/>
+      <path d="M382 143q33-2 60-20 56 35 113 0 31 17 71 20m-216-6v8m16-14v14m30-14v14m15-9v9m15-6v6m15-5v5m15-6v6m15-9v9m12-15v15m29-13v13m19-7v7" stroke="#296b73" stroke-width="1.1"/>
+      <path d="M378 145h257" stroke-width="2.5" stroke="#1d566b"/>
+      <path transform="translate(28 -12)" d="M499 73q5-2 10 2 1-6 7-8m13-7q5-2 8 1 3-6 7-7m-2 25q4-2 7 1 1-4 6-6" stroke-width="1.65" stroke="#24566b"/>
+    </g>
+    <path fill="#17465b" d="M810 176c52-4 115-25 150-23v23Z"/>
+    <text x="63" y="106" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="64" letter-spacing="-1.6" textLength="328" lengthAdjust="spacingAndGlyphs" fill="#183758">Hi! I'm Kai</text>
+  </g>
+</svg>
